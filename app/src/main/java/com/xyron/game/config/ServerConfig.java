@@ -18,9 +18,9 @@ public final class ServerConfig {
     private static final String TAG = "ServerConfig";
 
     // === UBAH KONFIGURASI SERVER, DISCORD & CDN DI SINI ===
-    public static final String SERVER_NAME = "SA-MP Roleplay";
-    public static final String SERVER_HOST = "51.83.49.125";
-    public static final int SERVER_PORT = 32601;
+    public static final String SERVER_NAME = "Woodlife Roleplay";
+    public static final String SERVER_HOST = "51.38.205.167";
+    public static final int SERVER_PORT = 16886;
     public static final String MANIFEST_URL = "https://raw.githubusercontent.com/tohbobo51/data-gta-base/main/manifest.json";
     public static final String DISCORD_URL = "https://discord.com/";
     // =======================================================
