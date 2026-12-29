@@ -1713,8 +1713,7 @@ void DisableCameraClearPlayerWeaponModePatch()
 void PatchFrameLimiter(uint8_t fps)
 {
 #if VER_x32
-    CHook::WriteMemory(GtaAddress(kFrameLimiterByteA32, 0), reinterpret_cast<uintptr_t>(&fps), 1);
-    CHook::WriteMemory(GtaAddress(kFrameLimiterByteB32, 0), reinterpret_cast<uintptr_t>(&fps), 1);
+    (void)fps;
 #else
     const uint32_t safeFps = std::max<uint32_t>(1, fps);
     const auto movzW = [](uint32_t reg, uint32_t imm) -> uint32_t {
