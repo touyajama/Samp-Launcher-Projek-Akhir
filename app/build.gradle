@@ -21,7 +21,7 @@ if (hasReleaseKeystore) {
 }
 
 android {
-    namespace 'com.woodlife.rp'
+    namespace 'com.xyron.game'
     compileSdkVersion 35
     ndkVersion "26.2.11394342"
 
