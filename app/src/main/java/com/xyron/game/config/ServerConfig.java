@@ -18,16 +18,16 @@ public final class ServerConfig {
     private static final String TAG = "ServerConfig";
 
     // === UBAH KONFIGURASI SERVER, DISCORD & CDN DI SINI ===
-    public static final String SERVER_NAME = "Woodlife Roleplay";
+    public static final String SERVER_NAME = "SA-MP Roleplay";
     public static final String SERVER_HOST = "51.38.205.167";
     public static final int SERVER_PORT = 16886;
     public static final String MANIFEST_URL = "https://raw.githubusercontent.com/tohbobo51/data-gta-base/main/manifest.json";
-    public static final String DISCORD_URL = "https://discord.com/";
+    public static final String DISCORD_URL = "https://discord.gg/7Ed5jHySM";
     // =======================================================
 
     public static final String UI_ENTRY_RELATIVE_PATH = "ui/index.html";
     public static final String SETTINGS_INI_RELATIVE_PATH = "SAMP/settings.ini";
-    public static final String DEFAULT_NICKNAME = "Player_Baru";
+    public static final String DEFAULT_NICKNAME = "Enter Name";
 
     public static final int CONNECT_TIMEOUT_MS = 15000;
     public static final int READ_TIMEOUT_MS = 30000;
