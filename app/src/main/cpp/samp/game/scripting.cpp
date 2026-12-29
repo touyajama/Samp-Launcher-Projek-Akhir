@@ -119,7 +119,13 @@ int ScriptCommand(const SCRIPT_COMMAND *pScriptCommand, ...)
     va_end(ap);
 
     //FLog("Executing ScriptBuf...");
+    FLog("SCRIPT BEGIN: opcode=0x%04X",
+     pScriptCommand->OpCode);
+
     int result = ExecuteScriptBuf();
+
+    FLog("SCRIPT END: opcode=0x%04X",
+     pScriptCommand->OpCode);
     if (var_pos) {
         for (int i = 0; i < var_pos; i++) {
             memcpy(pdwParamVars[i], &gst->dwLocalVar[i], sizeof(uint32_t));
