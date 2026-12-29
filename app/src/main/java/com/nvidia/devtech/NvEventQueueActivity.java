@@ -941,7 +941,7 @@ public abstract class NvEventQueueActivity
     }
 
     @SuppressWarnings("unused")
-    public boolean InitEGLAndGLES2(int EGLVersion) {
+   public synchronized boolean InitEGLAndGLES2(int EGLVersion) {
         System.out.println("InitEGLAndGLES2");
         if (cachedSurfaceHolder == null)
         {
