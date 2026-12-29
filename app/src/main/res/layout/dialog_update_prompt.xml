@@ -15,7 +15,7 @@
         android:paddingTop="6dp"
         android:paddingEnd="12dp"
         android:paddingBottom="6dp"
-        android:text="Pembaruan"
+        android:text="Update"
         android:textAllCaps="true"
         android:textColor="@android:color/white"
         android:textSize="9sp" />
@@ -26,7 +26,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="16dp"
         android:fontFamily="@font/montserrat_black"
-        android:text="Pembaruan data tersedia"
+        android:text="Data update available"
         android:textColor="@android:color/white"
         android:textSize="20sp" />
 
@@ -36,7 +36,7 @@
         android:layout_height="wrap_content"
         android:layout_marginTop="10dp"
         android:fontFamily="@font/montserrat_medium"
-        android:text="Unduh versi terbaru agar file game sesuai dengan server. Jika sudah diperbarui manual, abaikan pesan ini."
+        android:text="Download the latest version to match the server game files. If you have already updated manually, ignore this message."
         android:textColor="#D3C7E3"
         android:textSize="12sp" />
 
@@ -57,7 +57,7 @@
             android:minWidth="120dp"
             android:paddingStart="18dp"
             android:paddingEnd="18dp"
-            android:text="Nanti"
+            android:text="Later"
             android:textColor="@android:color/white"
             android:textSize="11sp" />
 
@@ -72,7 +72,7 @@
             android:minWidth="140dp"
             android:paddingStart="18dp"
             android:paddingEnd="18dp"
-            android:text="Perbarui"
+            android:text="Update"
             android:textColor="@android:color/white"
             android:textSize="11sp" />
     </LinearLayout>

@@ -570,7 +570,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:fontFamily="@font/montserrat_alternates_bold"
-                android:text="Pengaturan Render"
+                android:text="Render Settings"
                 android:textColor="#FFFFFFFF"
                 android:textSize="14sp" />
 
@@ -579,7 +579,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="4dp"
-                android:text="Profil Seimbang"
+                android:text="Balanced Profile"
                 android:textColor="#B8C6D1"
                 android:textSize="10sp" />
 
@@ -588,7 +588,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="12dp"
                 android:fontFamily="@font/montserrat_alternates_bold"
-                android:text="Kualitas"
+                android:text="Quality"
                 android:textColor="#F2D6A3"
                 android:textSize="10sp" />
 
@@ -622,7 +622,7 @@
                     android:background="@drawable/home_server_select_button"
                     android:fontFamily="@font/montserrat_alternates_bold"
                     android:gravity="center"
-                    android:text="Sedang"
+                    android:text="Medium"
                     android:textColor="#FFFFFFFF"
                     android:textSize="10sp" />
 
@@ -635,7 +635,7 @@
                     android:background="@drawable/launcher_field_surface_dark"
                     android:fontFamily="@font/montserrat_alternates_bold"
                     android:gravity="center"
-                    android:text="Tinggi"
+                    android:text="High"
                     android:textColor="#D4DEE4"
                     android:textSize="10sp" />
             </LinearLayout>
@@ -652,7 +652,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:fontFamily="@font/montserrat_alternates_bold"
-                    android:text="Jarak Pandang"
+                    android:text="View Distance"
                     android:textColor="#F2D6A3"
                     android:textSize="10sp" />
 
@@ -687,7 +687,7 @@
                     android:layout_height="wrap_content"
                     android:layout_weight="1"
                     android:fontFamily="@font/montserrat_alternates_bold"
-                    android:text="Batas FPS"
+                    android:text="FPS Limit"
                     android:textColor="#F2D6A3"
                     android:textSize="10sp" />
 
@@ -726,7 +726,7 @@
                     android:background="@drawable/launcher_field_surface_dark"
                     android:fontFamily="@font/montserrat_alternates_bold"
                     android:gravity="center"
-                    android:text="Bayangan: ON"
+                    android:text="Shadows: ON"
                     android:textColor="#D4DEE4"
                     android:textSize="10sp" />
 
@@ -739,7 +739,7 @@
                     android:background="@drawable/launcher_field_surface_dark"
                     android:fontFamily="@font/montserrat_alternates_bold"
                     android:gravity="center"
-                    android:text="Efek: ON"
+                    android:text="Effects: ON"
                     android:textColor="#D4DEE4"
                     android:textSize="10sp" />
             </LinearLayout>
@@ -760,7 +760,7 @@
                     android:background="@drawable/home_action_text_button"
                     android:fontFamily="@font/montserrat_alternates_bold"
                     android:gravity="center"
-                    android:text="Tutup"
+                    android:text="Close"
                     android:textColor="#D4DEE4"
                     android:textSize="10sp" />
 
@@ -773,7 +773,7 @@
                     android:background="@drawable/home_server_select_button"
                     android:fontFamily="@font/montserrat_alternates_bold"
                     android:gravity="center"
-                    android:text="Terapkan"
+                    android:text="Apply"
                     android:textColor="#FFFFFFFF"
                     android:textSize="10sp" />
             </LinearLayout>

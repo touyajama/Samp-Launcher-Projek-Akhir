@@ -9,7 +9,7 @@
     android:focusableInTouchMode="true">
 
     <!-- ===============================================================
-         HALAMAN 1: LOADING AWAL (FOTO/VIDEO TERPISAH, HANYA MUSIK & CEK FILE)
+         PAGE 1: INITIAL LOADING (SEPARATE PHOTO/VIDEO, MUSIC & FILE CHECK ONLY)
          =============================================================== -->
     <FrameLayout
         android:id="@+id/page_loading"
@@ -47,7 +47,7 @@
             android:paddingEnd="16dp"
             android:paddingBottom="12dp">
 
-            <!-- Popup Musik (Gaya xyron-update, selalu terlihat di atas kotak cek file) -->
+            <!-- Music Popup (xyron-update style, always visible above the file check panel) -->
             <LinearLayout
                 android:id="@+id/loading_music_player_layout"
                 android:layout_width="wrap_content"
@@ -69,7 +69,7 @@
                     android:fontFamily="@font/montserrat_medium"
                     android:maxWidth="175dp"
                     android:singleLine="true"
-                    android:text="Musik Server"
+                    android:text="Server Music"
                     android:textColor="#E6FFFFFF"
                     android:textSize="9sp" />
 
@@ -124,7 +124,7 @@
                 </LinearLayout>
             </LinearLayout>
 
-            <!-- Kotak Cek & Download File Ramping -->
+            <!-- Compact File Check & Download Panel -->
             <LinearLayout
                 android:id="@+id/panel_loading"
                 android:layout_width="match_parent"
@@ -152,7 +152,7 @@
                         android:paddingTop="2dp"
                         android:paddingEnd="7dp"
                         android:paddingBottom="2dp"
-                        android:text="Cek"
+                        android:text="Check"
                         android:textColor="#F6B93B"
                         android:textSize="8sp" />
 
@@ -167,7 +167,7 @@
                         android:paddingTop="2dp"
                         android:paddingEnd="7dp"
                         android:paddingBottom="2dp"
-                        android:text="Unduh"
+                        android:text="Download"
                         android:textColor="#A7B7C5"
                         android:textSize="8sp" />
 
@@ -182,7 +182,7 @@
                         android:paddingTop="2dp"
                         android:paddingEnd="7dp"
                         android:paddingBottom="2dp"
-                        android:text="Siap"
+                        android:text="Ready"
                         android:textColor="#A7B7C5"
                         android:textSize="8sp" />
 
@@ -195,7 +195,7 @@
                         android:ellipsize="end"
                         android:fontFamily="@font/montserrat_medium"
                         android:singleLine="true"
-                        android:text="Memeriksa kelengkapan file game..."
+                        android:text="Checking game files..."
                         android:textColor="@color/launcher_text_primary"
                         android:textSize="10sp" />
 
@@ -225,7 +225,7 @@
                         android:layout_height="wrap_content"
                         android:layout_marginStart="8dp"
                         android:fontFamily="@font/montserrat_medium"
-                        android:text="0/0 file"
+                        android:text="0/0 files"
                         android:textColor="#B8C7D6"
                         android:textSize="9sp" />
 
@@ -250,7 +250,7 @@
                         android:minWidth="0dp"
                         android:paddingStart="10dp"
                         android:paddingEnd="10dp"
-                        android:text="Ulangi"
+                        android:text="Retry"
                         android:textAllCaps="false"
                         android:textColor="@color/launcher_accent_gold_bright"
                         android:textSize="9sp"
@@ -271,7 +271,7 @@
     </FrameLayout>
 
     <!-- ===============================================================
-         HALAMAN 2: MENU UTAMA (GAYA XYRON-UPDATE, FOTO/VIDEO TERPISAH)
+         PAGE 2: MAIN MENU (XYRON-UPDATE STYLE, SEPARATE PHOTO/VIDEO)
          =============================================================== -->
     <androidx.constraintlayout.widget.ConstraintLayout
         android:id="@+id/page_menu"
@@ -310,7 +310,7 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent" />
 
-        <!-- Kiri Atas: Input Nama Pemain (Posisi & Gaya xyron-update) -->
+        <!-- Top Left: Player Name Input (xyron-update position & style) -->
         <LinearLayout
             android:id="@+id/menu_top_left"
             android:layout_width="wrap_content"
@@ -328,7 +328,7 @@
                 android:background="@drawable/xyron_edit_text_rounded"
                 android:fontFamily="@font/montserrat_bold"
                 android:gravity="center"
-                android:hint="Nama_Anda"
+                android:hint="Your_Name"
                 android:imeOptions="actionDone"
                 android:inputType="textNoSuggestions"
                 android:maxLength="24"
@@ -386,7 +386,7 @@
             </LinearLayout>
         </LinearLayout>
 
-        <!-- Kiri Bawah: Discord, Cek File, Pengaturan (Posisi social_layout xyron-update) -->
+        <!-- Bottom Left: Discord, Check Files, Settings (xyron-update social_layout position) -->
         <LinearLayout
             android:id="@+id/social_layout"
             android:layout_width="wrap_content"
@@ -451,7 +451,7 @@
                     android:layout_height="wrap_content"
                     android:layout_marginStart="6dp"
                     android:fontFamily="@font/montserrat_bold"
-                    android:text="Cek File"
+                    android:text="Check Files"
                     android:textColor="#FFFFFF"
                     android:textSize="10sp" />
             </LinearLayout>
@@ -479,13 +479,13 @@
                     android:layout_height="wrap_content"
                     android:layout_marginStart="6dp"
                     android:fontFamily="@font/montserrat_bold"
-                    android:text="Pengaturan"
+                    android:text="Settings"
                     android:textColor="#FFFFFF"
                     android:textSize="10sp" />
             </LinearLayout>
         </LinearLayout>
 
-        <!-- Kanan Bawah: Popup Musik + Tombol MAIN Biru (Posisi & Gaya xyron-update) -->
+        <!-- Bottom Right: Music Popup + Blue PLAY Button (xyron-update position & style) -->
         <LinearLayout
             android:id="@+id/menu_bottom_right"
             android:layout_width="wrap_content"
@@ -518,7 +518,7 @@
                     android:fontFamily="@font/montserrat_medium"
                     android:maxWidth="175dp"
                     android:singleLine="true"
-                    android:text="Musik Server"
+                    android:text="Server Music"
                     android:textColor="#E6FFFFFF"
                     android:textSize="9sp" />
 
@@ -581,7 +581,7 @@
                 android:fontFamily="@font/montserrat_black"
                 android:gravity="center"
                 android:minHeight="0dp"
-                android:text="MAIN"
+                android:text="PLAY"
                 android:textAllCaps="true"
                 android:textColor="#FFFFFF"
                 android:textSize="13sp" />

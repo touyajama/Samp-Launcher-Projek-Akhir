@@ -35,7 +35,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
-    <!-- Kanan Bawah: Pemutar Musik + Pil Status Loading -->
+    <!-- Bottom Right: Music Player + Loading Status Pill -->
     <LinearLayout
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
@@ -68,7 +68,7 @@
                 android:fontFamily="@font/montserrat_medium"
                 android:maxWidth="175dp"
                 android:singleLine="true"
-                android:text="Musik Server"
+                android:text="Server Music"
                 android:textColor="#E6FFFFFF"
                 android:textSize="9sp" />
 
@@ -140,7 +140,7 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:fontFamily="@font/montserrat_bold"
-                android:text="Memuat Aset Game..."
+                android:text="Loading Game Assets..."
                 android:textColor="#FFFFFF"
                 android:textSize="10sp" />
 

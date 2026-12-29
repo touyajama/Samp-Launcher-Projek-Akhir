@@ -20,7 +20,7 @@
             android:paddingTop="5dp"
             android:paddingEnd="10dp"
             android:paddingBottom="5dp"
-            android:text="Profil"
+            android:text="Profile"
             android:textAllCaps="true"
             android:textColor="@android:color/white"
             android:textSize="8sp" />
@@ -30,7 +30,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="12dp"
             android:fontFamily="@font/montserrat_black"
-            android:text="Ubah Nama"
+            android:text="Change Name"
             android:textColor="@android:color/white"
             android:textSize="18sp" />
 
@@ -39,7 +39,7 @@
             android:layout_height="wrap_content"
             android:layout_marginTop="5dp"
             android:fontFamily="@font/montserrat_medium"
-            android:text="Pilih nama pemain yang digunakan di server."
+            android:text="Choose the player name to use on the server."
             android:textColor="@color/launcher_text_secondary"
             android:textSize="9sp" />
 
@@ -50,7 +50,7 @@
             android:layout_marginTop="14dp"
             android:background="@drawable/launcher_field_surface_dark"
             android:fontFamily="@font/montserrat_bold"
-            android:hint="Nama kamu"
+            android:hint="Your name"
             android:imeOptions="actionDone|flagNoExtractUi"
             android:inputType="textPersonName"
             android:paddingStart="14dp"
@@ -74,7 +74,7 @@
                 android:background="@drawable/home_action_text_button"
                 android:fontFamily="@font/montserrat_bold"
                 android:gravity="center"
-                android:text="Batal"
+                android:text="Cancel"
                 android:textColor="@android:color/white"
                 android:textSize="10sp" />
 
@@ -87,7 +87,7 @@
                 android:background="@drawable/home_server_select_button"
                 android:fontFamily="@font/montserrat_bold"
                 android:gravity="center"
-                android:text="Simpan"
+                android:text="Save"
                 android:textColor="@android:color/white"
                 android:textSize="10sp" />
         </LinearLayout>
