@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-<title>HUD Server</title>
+<title>Server HUD</title>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; user-select: none; }
   html, body {
@@ -14,7 +14,7 @@
     color: #f7f4ee;
   }
 
-  /* HUD kanan atas */
+  /* Top-right HUD */
   .hud-card {
     position: fixed; top: 14px; right: 16px;
     min-width: 185px;
@@ -34,10 +34,10 @@
   .fill-eat { background: #f59e0b; }
   .weapon-line { margin-top: 6px; font-size: 11px; color: #d4dee4; display: flex; justify-content: space-between; }
 
-  /* HUD utama memakai tampilan Android (hud.xml); sembunyikan duplikatnya */
+  /* The main HUD uses the Android layout (hud.xml); hide the duplicate */
   .hud-card, .quick-bar { display: none !important; }
 
-  /* Tombol cepat di kiri atas */
+  /* Quick buttons in the top-left corner */
   .quick-bar {
     position: fixed; top: 14px; left: 16px;
     display: flex; gap: 8px;
@@ -53,7 +53,7 @@
   }
   .hud-btn:active { transform: scale(0.96); }
 
-  /* Speedometer kanan bawah (muncul saat di kendaraan) */
+  /* Bottom-right speedometer (shown while in a vehicle) */
   .speedo {
     position: fixed; bottom: 18px; right: 18px;
     padding: 10px 16px;
@@ -68,7 +68,7 @@
   .speed-val { font-size: 28px; font-weight: 900; line-height: 1; color: #ffffff; }
   .speed-unit { font-size: 10px; color: #38bdf8; letter-spacing: 1px; font-weight: 700; }
 
-  /* Panel menu interaktif */
+  /* Interactive menu panel */
   .panel-backdrop {
     position: fixed; inset: 0;
     display: none;
@@ -95,7 +95,7 @@
     border: 1px solid rgba(255,255,255,0.2); background: transparent; color: #f7f4ee; font-weight: 700; font-size: 12px;
   }
 
-  /* Toast notifikasi */
+  /* Toast notification */
   .toast {
     position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%);
     padding: 8px 14px; border-radius: 10px;
@@ -109,30 +109,30 @@
 </head>
 <body>
   <div class="quick-bar">
-    <button class="hud-btn" id="btnTest" type="button">UJI /test</button>
+    <button class="hud-btn" id="btnTest" type="button">TEST /test</button>
     <button class="hud-btn" id="btnMenu" type="button">MENU</button>
   </div>
 
   <div class="hud-card" id="hudCard">
     <div class="money" id="moneyVal">Rp 0</div>
-    <div class="bar-row"><span class="bar-lbl">DARAH</span><div class="bar-bg"><div class="bar-fill fill-hp" id="hpBar" style="width:100%"></div></div></div>
-    <div class="bar-row"><span class="bar-lbl">ROMPI</span><div class="bar-bg"><div class="bar-fill fill-armour" id="armourBar" style="width:0%"></div></div></div>
-    <div class="bar-row"><span class="bar-lbl">LAPAR</span><div class="bar-bg"><div class="bar-fill fill-eat" id="eatBar" style="width:100%"></div></div></div>
-    <div class="weapon-line"><span id="weaponLabel">Senjata #0</span><span id="ammoLabel">0</span></div>
+    <div class="bar-row"><span class="bar-lbl">HEALTH</span><div class="bar-bg"><div class="bar-fill fill-hp" id="hpBar" style="width:100%"></div></div></div>
+    <div class="bar-row"><span class="bar-lbl">ARMOUR</span><div class="bar-bg"><div class="bar-fill fill-armour" id="armourBar" style="width:0%"></div></div></div>
+    <div class="bar-row"><span class="bar-lbl">HUNGER</span><div class="bar-bg"><div class="bar-fill fill-eat" id="eatBar" style="width:100%"></div></div></div>
+    <div class="weapon-line"><span id="weaponLabel">Weapon #0</span><span id="ammoLabel">0</span></div>
   </div>
 
   <div class="speedo" id="speedo">
     <div class="speed-val" id="speedVal">0</div>
-    <div class="speed-unit">KM/J</div>
+    <div class="speed-unit">KM/H</div>
   </div>
 
   <div class="panel-backdrop" id="menuBackdrop">
     <div class="panel">
-      <h2>Menu Server</h2>
-      <p>Saat panel ini terbuka, sentuhan ditangani oleh tampilan menu. Saat ditutup, sentuhan kembali ke kontrol permainan.</p>
+      <h2>Server Menu</h2>
+      <p>When this panel is open, touch input is handled by the menu. When closed, touch input returns to the game controls.</p>
       <div class="panel-actions">
-        <button class="btn-primary" id="btnSendPacket" type="button">Kirim Paket 1001</button>
-        <button class="btn-close" id="btnCloseMenu" type="button">Tutup</button>
+        <button class="btn-primary" id="btnSendPacket" type="button">Send Packet 1001</button>
+        <button class="btn-close" id="btnCloseMenu" type="button">Close</button>
       </div>
     </div>
   </div>
@@ -181,9 +181,9 @@
   document.getElementById('btnTest').addEventListener('click', function () {
     if (bridge && bridge.sendCommand) {
       bridge.sendCommand('/test');
-      showToast('Perintah /test dikirim ke server');
+      showToast('Command /test sent to the server');
     } else {
-      showToast('Pratinjau: /test');
+      showToast('Preview: /test');
     }
   });
 
@@ -192,7 +192,7 @@
   document.getElementById('btnSendPacket').addEventListener('click', function () {
     if (bridge && bridge.sendPacket) {
       bridge.sendPacket(1001, JSON.stringify({ action: 'ping', ts: Date.now() }));
-      showToast('Paket 1001 terkirim');
+      showToast('Packet 1001 sent');
     }
   });
 
@@ -202,8 +202,8 @@
       document.getElementById('hpBar').style.width = clamp(data.hp, 0, 100) + '%';
       document.getElementById('armourBar').style.width = clamp(data.armour, 0, 100) + '%';
       document.getElementById('eatBar').style.width = clamp(data.eat, 0, 100) + '%';
-      document.getElementById('moneyVal').textContent = 'Rp ' + (Number(data.money) || 0).toLocaleString('id-ID');
-      document.getElementById('weaponLabel').textContent = 'Senjata #' + (Number(data.gunId) || 0);
+      document.getElementById('moneyVal').textContent = 'Rp ' + (Number(data.money) || 0).toLocaleString('en-US');
+      document.getElementById('weaponLabel').textContent = 'Weapon #' + (Number(data.gunId) || 0);
       document.getElementById('ammoLabel').textContent = String(Number(data.ammo) || 0);
     } else if (eventName === 'speedo') {
       var active = Boolean(data.inVehicle);
