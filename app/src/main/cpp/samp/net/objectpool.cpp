@@ -2,6 +2,7 @@
 #include "../game/game.h"
 #include "netgame.h"
 #include <cmath>
+#include "../game/Models/ModelInfo.h"
 
 extern CGame *pGame;
 extern CNetGame *pNetGame;
@@ -36,6 +37,13 @@ bool CObjectPool::New(OBJECTID ObjectID, int iModel, CVector vecPos, CVector vec
 	if (m_pObjects[ObjectID] != nullptr) {
 		Delete(ObjectID);
 	}
+
+	if (iModel < 0 ||
+    iModel >= CModelInfo::NUM_MODEL_INFOS ||
+    !CModelInfo::GetModelInfo(iModel)) {
+    FLog("[OBJ_SAFE] Skipping unsupported model %d", iModel);
+    return false;
+    }
 
 	m_pObjects[ObjectID] = pGame->NewObject(iModel, vecPos, vecRot, fDrawDistance);
 	if (!m_pObjects[ObjectID]) {
